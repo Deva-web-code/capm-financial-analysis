@@ -1,0 +1,4 @@
+asset,alpha,alpha_p,alpha_ci_low,alpha_ci_high,beta,beta_ci_low,beta_ci_high,r_squared,avg_excess_return,months
+Google,0.7645,0.1185,-0.1952,1.7243,1.0423,0.8435,1.2411,0.4458,1.6795,116
+Apple,0.9848,0.0681,-0.0733,2.043,1.2518,1.0506,1.453,0.4754,2.0838,116
+Bitcoin,5.5727,0.0049,1.6867,9.4587,1.6948,0.9072,2.4823,0.115,7.0605,116
